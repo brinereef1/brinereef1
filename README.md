@@ -26,10 +26,6 @@
 
 Currently crafting immersive game experiences at **Webhibe Technologies**, with expertise in clean architecture, maintainable code, and production-ready features delivered in agile environments.
 
-- 📍 **Location:** Serampore, West Bengal, India
-- 📧 **Email:** santra.brine2020@gmail.com
-- 🎓 **Education:** BCA (IGNOU - Pursuing) | Game Dev Diploma (Red Apple Learning - Completed)
-
 ---
 
 ## ⚡ Core Skills
